@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Ambiente local
+conda_env/
+.env/
+.local/
+
+# Outputs (mantenha apenas a estrutura, opcional)
+outputs/figures/*
+!outputs/figures/.gitkeep
+
+# Models (geralmente grandes ou gerados)
+models/*.pkl
+models/*.h5
+
+# Não excluir dados brutos do projeto
+# data/raw/hotel_bookings.csv NÃO está excluído
